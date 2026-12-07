@@ -1,0 +1,44 @@
+# Input data and datasets
+orders.csv
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.jsonl
+*.parquet
+*.sqlite
+*.db
+
+# Python environments
+.venv/
+venv/
+env/
+ENV/
+.virtualenv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Credentials and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*
+.streamlit/secrets.toml
+.streamlit/secrets.*
